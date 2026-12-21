@@ -1193,6 +1193,7 @@
   published: 2020-10-30
   isbn: "9791165213183"
   category: "네트워크"
+  out_of_print: true
 
 # ── 보안
 - title: "웹 해킹 & 보안 완벽 가이드"
